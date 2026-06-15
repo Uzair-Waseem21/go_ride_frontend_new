@@ -1,0 +1,11 @@
+package com.goride.utils
+
+object Constants {
+    const val BASE_URL = "http://10.43.165.90:8000/"
+    const val DATASTORE_NAME = "goride_prefs"
+    
+    // API Endpoints
+    const val LOGIN_URL = "auth/login/"
+    const val SIGNUP_URL = "auth/signup/"
+    const val RIDE_URL = "rides/"
+}
